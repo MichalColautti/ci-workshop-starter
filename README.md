@@ -1,5 +1,7 @@
 # Warsztat: Ciągła Integracja (CI) z GitHub Actions
 
+[![CI](https://github.com/MichalColautti/ci-workshop-starter/actions/workflows/ci.yml/badge.svg)](https://github.com/MichalColautti/ci-workshop-starter/actions/workflows/ci.yml)
+
 Repozytorium startowe warsztatu. Aplikacja to mały **kalkulator średniej ważonej ocen**:
 
 - `backend/` – FastAPI + pytest. Endpoint `POST /api/average` liczy średnią ważoną punktami ECTS.
